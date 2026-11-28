@@ -11,8 +11,6 @@
   <span align="center">A collection of custom themes that brings 'Windows Aero' appearance from various eras to the modern version of Windows</span>
 </p>
 <h3 align="center">
-  <a href="#Roadmap">Roadmap</a>
-  <span>•</span>
   <a href="#compatibility">Compatibility</a>
   <span>•</span>
   <a href="#Installation">Installation</a>
@@ -22,11 +20,11 @@
 
 ## Aero10.1
 
-Aero10.1 themes are targeting to be work on **Windows 11** with Start menu and Taskbar theming support (requires Explorer7)
+Aero10.1 themes are targeting to be work on **Windows 10/11** with Start menu and Taskbar theming support (requires Explorer7 as a shell)
 
 ### Aero10.1: Seven
 
-A full port of Windows 7 theme. Dark mode included
+A full port of Windows 7 theme.
 
 <details>
 <summary>Aero10.1: Seven screenshot</summary>
@@ -42,68 +40,28 @@ A full dark mode theme based on Windows 7 appearance
 <img src=".github/screenshots/gray7.png" />
 </details>
 
-#### [Get the latest Aero10.1: Seven and Gray7 in GitHub Releases](https://github.com/vaporvance/aero10/releases/tag/seven-v1.0.3)
+#### [Get the latest Aero10.1: Seven and Gray7 in GitHub Releases](https://github.com/vaporvance/aero10/releases/)
 
 ## Aero10
 
-Aero10 themes are targeting to be work on **Windows 10**.
+Aero10 themes are targeting to be work on **Windows 10 Only**.
 
 > [!WARNING]
 > Do not expect any Aero10 update in the future except for critical update as my computer is not capable for Windows 10 anymore. Decided to upload it here just for archival purpose in case if DeviantArt goes wrong.
 
 #### [Aero10 archive in GitHub Releases](https://github.com/vaporvance/aero10/releases/tag/a10-archive)
 
-## Roadmap
-
-Here is the roadmap of this project. Please do not ask for ETA.
-
-| Name | Progress |
-| -------- | -------- |
-| Aero10.1: Seven | ✅ Completed |
-| Gray7 | ✅ Completed |
-| Aero10.1: Metro | 📌 Planned |
-| Gray8 & Gray8.1 | 📌 Planned |
-| Aero10.1: Vista | 📌 Planned  |
-| GrayVista | ❌ Not Planned  |
-| All Aero10 themes | ❌❌❌ Discontinued |
-
-
 ## Compatibility
 **Aero10** is designed to be working on following Windows 10 version 
-<details>
-<summary>Click to expand</summary>
-<br>
 
-| Name | Version |
-| -------- | -------- |
-| Windows 10 May 2019 Update | 1903 |
-| Windows 10 November 2019 Update | 1909 |
-| Windows 10 May 2020 Update | 2004 |
-| Windows 10 October 2020 Update | 20H2 |
-| Windows 10 May 2021 Update | 21H1 |
-| Windows 10 November 2021 Update | 21H2 |
-| Windows 10 2022 Update | 22H2 |
-
-</details>
+- Windows 10 version 1903-22H2
 
 **Aero10.1** is designed to be working on following Windows 11 version
-<details>
-<summary>Click to expand</summary>
-<br>
 
-| Name | Version |
-| -------- | -------- |
-| Windows 11 2022 Update | 22H2 |
-| Windows 11 2023 Update | 23H2 |
-| Windows 11 2024 Update | 24H2 |
-| Windows 11 2025 Update | 25H2 |
-| Future Windows version | vNext* |
-
-<small>**Aero10.1 were based on Win11 28000 msstyle, it should be compatible. Though it never been tested.*
-
-**In technically Aero10.1 themes are applyable on Windows 10 but not recommend*</small>
-
-</details>
+- Windows 10 version 1903-22H2
+- Windows 11 version 22H2-26H2
+  
+<small>**Windows on ARM never been tested*</small>
 
 ## Installation
 
@@ -112,7 +70,7 @@ Here is the roadmap of this project. Please do not ask for ETA.
     - [SecureUxTheme](https://github.com/namazso/SecureUxTheme)
     - [UXTheme hook](https://windhawk.net/mods/uxtheme-hook) Windhawk mod
 2. Extract the downloaded zip and place the contents in C:\Windows\Resources\Themes
-3. Apply the theme through Windows Settings > Personalization page
+3. Apply the theme through Windows Settings > Personalization > Themes page
 
 The theme should apply now, if the theme is not  working, check if your system have been patched correctly
 ### Things to do after applying the theme
@@ -175,7 +133,7 @@ The theme should apply now, if the theme is not  working, check if your system h
 
 <details ><summary>25H2++ Command bar-styled setup</summary>
 
-- Replacing explorerframe.dll with 21332 one cause Explorer to crash, so there is no method to get Aerexplorer working yet. Sorry
+- Replacing explorerframe.dll with 21332 one cause Explorer to crash. to prevent crashing, install "Legacy Search Bar" Windhawk mod before replacing explorerframe.
 
 </details>
 
@@ -194,6 +152,6 @@ This project distributed under Creative Commons Attribution-NonCommercial-ShareA
 
 Windows Vista, Windows 7, Windows 8, Windows logo are trademarks/registered trademarks of Microsoft.
 
-## 
+## In case if you want to buy me some coffee
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vaporvance)
