@@ -76,7 +76,7 @@ The theme should apply now, if the theme is not  working, check if your system h
 ### Things to do after applying the theme
 <details ><summary>Windows Vista-styled theme setup</summary>
 
-4. Enable Aero glass and Windows Vista title bar button style by installing [OpenGlass](https://github.com/ALTaleX531/OpenGlass) or [OpenGlass fork with frame highlights](https://github.com/tetawaves/OpenGlass) and a Windows Vista preset
+4. Enable Aero glass and Windows Vista title bar button style by installing [OpenGlass](https://github.com/ALTaleX531/OpenGlass) or [OpenGlass fork with frame highlights](https://github.com/Win10to7/OpenGlass-10to7/releases) and a Windows Vista preset
 5. Install [Windhawk](https://windhawk.net) with these following mods
     - <b>You need to read every mod's readme carefully to get it installed correctly, not just click install</b>
     - (Windows 10 only) Aerexplorer. Need further tweaks in mod settings. Windows 11 user see below
@@ -92,7 +92,7 @@ The theme should apply now, if the theme is not  working, check if your system h
 </details>
 <details ><summary>Windows 7-styled theme setup</summary>
 
-4. Enable Aero glass and Windows 7 title bar button style by installing [OpenGlass](https://github.com/ALTaleX531/OpenGlass) or [OpenGlass fork with frame highlights](https://github.com/tetawaves/OpenGlass) and a Windows 7 preset
+4. Enable Aero glass and Windows 7 title bar button style by installing [OpenGlass](https://github.com/ALTaleX531/OpenGlass) or [OpenGlass fork with frame highlights](https://github.com/Win10to7/OpenGlass-10to7/releases) and a Windows 7 preset
 5. Install [Windhawk](https://windhawk.net) with these following mods
     - <b>You need to read every mod's readme carefully to get it installed correctly, not just click install</b>
     - (Windows 10 only) Aerexplorer. Need further tweaks in mod settings. Windows 11 user see below
@@ -110,7 +110,7 @@ The theme should apply now, if the theme is not  working, check if your system h
 
 <details><summary>Windows 8-styled theme setup</summary>
 
-4. Enable Windows 8 title bar style by installing [OpenGlass](https://github.com/ALTaleX531/OpenGlass) or [OpenGlass fork with frame highlights](https://github.com/tetawaves/OpenGlass) and a Windows 8 preset
+4. Enable Windows 8 title bar style by installing [OpenGlass](https://github.com/ALTaleX531/OpenGlass) or [OpenGlass fork with frame highlights](https://github.com/Win10to7/OpenGlass-10to7/releases) and a Windows 8 preset
 5. Install [Windhawk](https://windhawk.net) with these following mods
     - <b>You need to read every mod's readme carefully to get it installed correctly, not just click install</b>
     - (Windows 10 only) Aerexplorer. Need further tweaks in mod settings. Windows 11 user see below
