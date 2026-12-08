@@ -20,7 +20,7 @@
 
 ## Aero10.1
 
-Aero10.1 themes are targeting to be work on **Windows 10/11** with Start menu and Taskbar theming support (requires Explorer7 as a shell)
+Aero10.1 themes are targeting to be work on **Windows 10/11** with Start menu and Taskbar theming support (requires Explorer7 or ExplorerEx-Vista as a shell)
 
 ### Aero10.1: Seven
 
@@ -40,7 +40,16 @@ A full dark mode theme based on Windows 7 appearance
 <img src=".github/screenshots/gray7.png" />
 </details>
 
-#### [Get the latest Aero10.1: Seven and Gray7 in GitHub Releases](https://github.com/vaporvance/aero10/releases/)
+### Aero10.1: Vista
+
+A full port of Windows Vista theme.
+
+<details>
+<summary>Aero10.1: Vista screenshot</summary>
+<img src=".github/screenshots/a10p1-vista.png" />
+</details>
+
+#### [Get the latest Aero10.1 themes in GitHub Releases](https://github.com/vaporvance/aero10/releases/)
 
 ## Aero10
 
